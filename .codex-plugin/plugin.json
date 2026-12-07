@@ -1,0 +1,25 @@
+{
+  "name": "res-fluxo",
+  "version": "1.0.0",
+  "description": "Estudo RES de produtos SaaS e continuação até arquitetura, implementação, testes e lançamento conforme o escopo autorizado.",
+  "author": {
+    "name": "Dionísio Fábio Dalcin Mata"
+  },
+  "keywords": [
+    "res",
+    "reverse-engineering-saas",
+    "produto",
+    "implementacao"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Res Fluxo",
+    "shortDescription": "Estude um SaaS e continue a construção a partir da base RES.",
+    "developerName": "Dionísio Fábio Dalcin Mata",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ]
+  }
+}
